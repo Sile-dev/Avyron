@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090b0f">
+  <meta name="description" content="AVYRON — Learn digital assets, explore markets and practise with simulated trading.">
+  <title>AVYRON — The Future of Digital Finance</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="splash" class="splash">
+    <div class="splash-mark">A<span>.</span></div>
+    <div class="splash-name">AVYRON</div>
+    <div class="splash-line">THE FUTURE OF DIGITAL FINANCE</div>
+    <div class="loader"><i></i></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="AVYRON home"><span class="brand-mark">A</span><span>AVYRON</span></a>
+    <nav class="desktop-nav">
+      <a href="#markets">Markets</a><a href="#academy">Academy</a><a href="#demo">Demo trading</a>
+    </nav>
+    <div class="top-actions">
+      <button class="text-button" id="loginTop">Log in</button>
+      <button class="gold-button small" id="signupTop">Get started</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> DIGITAL FINANCE, REIMAGINED</div>
+        <h1>Make your next move<br><em>an informed one.</em></h1>
+        <p>Explore digital-asset markets, build your trading knowledge and practise strategies in a risk-free environment.</p>
+        <div class="hero-actions"><button class="gold-button" id="heroSignup">Create your account <span>↗</span></button><a class="outline-button" href="#academy">Explore the academy</a></div>
+        <div class="trust-note"><span>●</span> Learn first. Practise safely. Make informed decisions.</div>
+      </div>
+      <div class="hero-card">
+        <div class="card-top"><span>MARKET SNAPSHOT</span><span class="live-label"><i></i> MARKET DATA</span></div>
+        <div class="hero-balance"><small>Bitcoin / USD</small><strong id="heroBtc">$—</strong><span id="heroBtcChange" class="muted">Loading market data…</span></div>
+        <div class="chart-art"><svg viewBox="0 0 520 180" preserveAspectRatio="none" aria-label="Decorative market chart"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d8b66a" stop-opacity=".28"/><stop offset="1" stop-color="#d8b66a" stop-opacity="0"/></linearGradient></defs><path d="M0 140 C25 132 30 145 54 120 S88 126 108 105 S145 124 168 91 S201 104 225 79 S260 105 286 70 S322 87 350 57 S386 72 410 43 S445 60 470 25 S500 34 520 10 L520 180 L0 180Z" fill="url(#fill)"/><path d="M0 140 C25 132 30 145 54 120 S88 126 108 105 S145 124 168 91 S201 104 225 79 S260 105 286 70 S322 87 350 57 S386 72 410 43 S445 60 470 25 S500 34 520 10" fill="none" stroke="#d8b66a" stroke-width="3"/></svg></div>
+        <div class="card-foot"><span>Illustrative market view</span><span>Data may be delayed</span></div>
+      </div>
+    </section>
+
+    <section id="markets" class="section-wrap section-block">
+      <div class="section-heading"><div><div class="eyebrow">EXPLORE THE MARKET</div><h2>Market watch</h2></div><span class="subtle">Indicative public-market data</span></div>
+      <div class="market-table">
+        <div class="market-row market-head"><span>Asset</span><span>Price (USD)</span><span>24h</span><span>Market</span></div>
+        <div id="marketRows"><div class="empty-state">Loading market data…</div></div>
+      </div>
+      <p class="disclaimer">Market data is informational only and is not a recommendation to buy or sell any asset.</p>
+    </section>
+
+    <section id="academy" class="section-block academy-section">
+      <div class="section-wrap">
+        <div class="section-heading"><div><div class="eyebrow">AVYRON ACADEMY</div><h2>Knowledge is your<br><em>strongest asset.</em></h2></div><p class="section-intro">Structured lessons for every stage of your learning journey. Start with the fundamentals and progress at your own pace.</p></div>
+        <div class="course-grid">
+          <article class="course-card"><div class="course-icon">01</div><span class="level">BEGINNER · 5 LESSONS</span><h3>Crypto Foundations</h3><p>Understand blockchain, digital assets, wallets and how crypto markets work.</p><button class="course-link" data-course="foundations">View course <b>↗</b></button></article>
+          <article class="course-card"><div class="course-icon">02</div><span class="level">BEGINNER · 6 LESSONS</span><h3>Reading the Charts</h3><p>Learn candles, price action, trends and the basics of chart interpretation.</p><button class="course-link" data-course="charts">View course <b>↗</b></button></article>
+          <article class="course-card"><div class="course-icon">03</div><span class="level">INTERMEDIATE · 7 LESSONS</span><h3>Risk Management</h3><p>Explore position sizing, risk/reward, trading plans and emotional discipline.</p><button class="course-link" data-course="risk">View course <b>↗</b></button></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="section-wrap section-block demo-section">
+      <div class="demo-copy"><div class="eyebrow">PRACTISE WITHOUT REAL MONEY</div><h2>Build confidence<br><em>before taking risk.</em></h2><p>Try the AVYRON demo portfolio with virtual funds. It is a learning simulator, not a real exchange or wallet.</p><button class="gold-button" id="openDemo">Open demo trading <span>↗</span></button></div>
+      <div class="demo-preview"><div class="demo-preview-top"><span>DEMO PORTFOLIO</span><span class="demo-pill">SIMULATED</span></div><small>Virtual balance</small><strong>$10,000.00</strong><div class="demo-bars"><i style="height:35%"></i><i style="height:52%"></i><i style="height:42%"></i><i style="height:68%"></i><i style="height:55%"></i><i style="height:82%"></i><i style="height:72%"></i><i style="height:95%"></i><i style="height:78%"></i><i style="height:100%"></i></div><div class="demo-preview-foot"><span>Virtual funds only</span><span>Resettable practice account</span></div></div>
+    </section>
+
+    <section class="section-wrap section-block final-cta"><div><div class="eyebrow">YOUR JOURNEY STARTS HERE</div><h2>Learn. Explore. <em>Practise.</em></h2><p>Take the first step with AVYRON Academy and demo tools.</p></div><button class="gold-button" id="bottomSignup">Join AVYRON <span>↗</span></button></section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">A</span><span>AVYRON</span></a><span>© <span id="year"></span> AVYRON. All rights reserved.</span><span>Developed by <b>SILE</b></span></footer>
+
+  <div class="modal-backdrop" id="authModal" aria-hidden="true"><div class="modal"><button class="close-modal" data-close="authModal">×</button><div class="eyebrow">WELCOME TO AVYRON</div><h2 id="authTitle">Create your account</h2><p class="modal-sub">Account access is in local preview mode until Supabase is configured.</p><form id="authForm"><label>Full name<input id="authName" placeholder="Your name" autocomplete="name"></label><label>Email address<input id="authEmail" type="email" placeholder="you@example.com" required autocomplete="email"></label><label>Password<input id="authPassword" type="password" placeholder="At least 6 characters" required minlength="6" autocomplete="new-password"></label><button class="gold-button full" type="submit">Continue <span>↗</span></button></form><p class="switch-auth" id="switchAuth">Already have an account? <button>Log in</button></p><div class="form-message" id="authMessage"></div></div></div>
+
+  <div class="modal-backdrop" id="demoModal" aria-hidden="true"><div class="modal wide-modal"><button class="close-modal" data-close="demoModal">×</button><div class="eyebrow">AVYRON DEMO</div><h2>Practice portfolio</h2><div class="demo-warning">SIMULATION ONLY — no real funds, deposits or withdrawals.</div><div class="sim-balance"><small>Virtual balance</small><strong id="simBalance">$10,000.00</strong></div><div class="sim-controls"><label>Asset<select id="simAsset"><option value="BTC">Bitcoin (BTC)</option><option value="ETH">Ethereum (ETH)</option><option value="SOL">Solana (SOL)</option></select></label><label>Amount in USD<input id="simAmount" type="number" min="1" max="10000" value="100"></label></div><div class="sim-actions"><button class="gold-button" id="simBuy">Simulate buy</button><button class="outline-button" id="simSell">Simulate sell</button><button class="reset-button" id="simReset">Reset</button></div><div id="simMessage" class="form-message"></div><div class="holdings" id="holdings"></div></div></div>
+
+  <div class="modal-backdrop" id="courseModal" aria-hidden="true"><div class="modal wide-modal"><button class="close-modal" data-close="courseModal">×</button><div class="eyebrow">AVYRON ACADEMY</div><h2 id="courseTitle">Course</h2><p id="courseDescription" class="modal-sub"></p><div id="courseLessons" class="lesson-list"></div><p class="disclaimer">Educational material only. No lesson guarantees trading profits.</p></div></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <script>if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(()=>{});</script>
+</body>
+</html>
